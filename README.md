@@ -5,14 +5,18 @@ document text by following up to two outgoing `REFERENCES` relationships.
 Each result shows the document titles along the path and the text of the
 destination document.
 
-## Run the examples
+## Setup
 
 Start a Neo4j instance, for example in Neo4j Desktop. From this directory,
 install the Python driver into your active virtual environment.
 
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
 python -m pip install 'neo4j>=5.8,<7'
 ```
+
+## Run the examples
 
 In zsh, enter your Neo4j password at the prompt and run either or both examples.
 

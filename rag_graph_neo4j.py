@@ -89,7 +89,7 @@ def run_example(documents, references, start_id):
         for record in records:
             print(" -> ".join(record["titles"]))
             print(f"  {record['text']}")
-
+            print()
 
 def main():
     run_example(DOCUMENTS, REFERENCES, start_id="onboarding")
