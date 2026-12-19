@@ -1,0 +1,6 @@
+{
+  "id": "healthcare-discharge",
+  "title": "Discharge planning",
+  "text": "The care coordination team records the transition of care in the electronic health record and includes a medication reconciliation note in the discharge summary.",
+  "references": ["healthcare-medication-reconciliation"]
+}

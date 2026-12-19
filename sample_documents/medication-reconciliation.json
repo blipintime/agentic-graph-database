@@ -1,0 +1,6 @@
+{
+  "id": "healthcare-medication-reconciliation",
+  "title": "Medication reconciliation",
+  "text": "The reconciliation note records discrepancies between the home medication list and the discharge medication list for review at the follow-up visit.",
+  "references": ["healthcare-follow-up"]
+}
