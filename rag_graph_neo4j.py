@@ -62,7 +62,7 @@ def seed_documents(transaction, documents, references):
     transaction.run(UPSERT_REFERENCES, references=references).consume()
 
 
-def run_example(documents, references, start_id):
+def connect():
     password = os.getenv("NEO4J_PASSWORD")
     if not password:
         raise SystemExit("Set NEO4J_PASSWORD to your Neo4j password.")
@@ -78,7 +78,12 @@ def run_example(documents, references, start_id):
     username = os.getenv("NEO4J_USERNAME", "neo4j")
     database = os.getenv("NEO4J_DATABASE", "neo4j")
 
-    with GraphDatabase.driver(uri, auth=(username, password)) as driver:
+    return GraphDatabase.driver(uri, auth=(username, password)), database
+
+
+def run_example(documents, references, start_id):
+    driver, database = connect()
+    with driver:
         with driver.session(database=database) as session:
             session.run(CREATE_DOCUMENT_CONSTRAINT).consume()
             session.execute_write(seed_documents, documents, references)
@@ -90,6 +95,7 @@ def run_example(documents, references, start_id):
             print(" -> ".join(record["titles"]))
             print(f"  {record['text']}")
             print()
+
 
 def main():
     run_example(DOCUMENTS, REFERENCES, start_id="onboarding")

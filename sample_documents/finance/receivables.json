@@ -1,0 +1,68 @@
+{
+  "as_of": "2026-12-19",
+  "customers": [
+    {
+      "id": "C-001",
+      "name": "Alder Office Supply",
+      "parent": {"id": "P-001", "name": "Alder Group"},
+      "invoices": [
+        {"id": "INV-101", "due_on": "2026-12-05", "amount_cents": 120000},
+        {"id": "INV-102", "due_on": "2027-01-08", "amount_cents": 75000}
+      ]
+    },
+    {
+      "id": "C-002",
+      "name": "Alder Distribution",
+      "parent": {"id": "P-001", "name": "Alder Group"},
+      "invoices": [
+        {
+          "id": "INV-201",
+          "due_on": "2026-12-10",
+          "amount_cents": 180000,
+          "payment": {"id": "PAY-201", "posted_on": "2026-12-15", "amount_cents": 50000}
+        }
+      ]
+    },
+    {
+      "id": "C-003",
+      "name": "Brookside Catering",
+      "invoices": [
+        {
+          "id": "INV-301",
+          "due_on": "2026-12-12",
+          "amount_cents": 92000,
+          "promise": {
+            "id": "PTP-301",
+            "pay_on": "2026-12-28",
+            "text": "Brookside Catering confirmed it will pay the full invoice balance on December 28, 2026."
+          }
+        }
+      ]
+    },
+    {
+      "id": "C-004",
+      "name": "Cedar Printworks",
+      "invoices": [
+        {"id": "INV-401", "due_on": "2026-12-23", "amount_cents": 44000},
+        {"id": "INV-402", "due_on": "2026-12-31", "amount_cents": 61000},
+        {"id": "INV-403", "due_on": "2027-01-07", "amount_cents": 83000},
+        {"id": "INV-404", "due_on": "2027-01-14", "amount_cents": 39000}
+      ]
+    },
+    {
+      "id": "C-005",
+      "name": "Dunlin Fixtures",
+      "invoices": [
+        {
+          "id": "INV-501",
+          "due_on": "2026-12-08",
+          "amount_cents": 145000,
+          "dispute": {
+            "id": "DSP-501",
+            "text": "Dunlin Fixtures is withholding payment because the invoice bills 50 units and the signed delivery receipt shows 40. Accounts payable is waiting for a corrected invoice."
+          }
+        }
+      ]
+    }
+  ]
+}

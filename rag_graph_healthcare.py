@@ -5,7 +5,7 @@ from pathlib import Path
 
 from rag_graph_neo4j import run_example
 
-SAMPLE_DIRECTORY = Path(__file__).resolve().parent / "sample_documents"
+SAMPLE_DIRECTORY = Path(__file__).resolve().parent / "sample_documents" / "health"
 
 
 def load_sample_documents(directory):
